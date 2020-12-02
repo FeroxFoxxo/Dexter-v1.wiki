@@ -48,4 +48,4 @@ To initialize Dexter, please click the `Start` button at the top of the Visual S
 
 Once it has initialized, it will print `Gateway: Ready` and the ASCII art at the top should change to the name of the bot. The title of the console should also change accordingly, showing related information.
 
-To enable notifications for when Dexter has booted, please enable the `EnableStartupAlert` field in the `BotConfiguration.JSON` file.
+To enable notifications for when Dexter has booted, please enable the `EnableStartupAlert` field in the `BotConfiguration.JSON` file. This will post into the channel specified in `ModerationLogChannelID`.
