@@ -12,7 +12,7 @@ Make sure you have the following dependencies available:
 
 ## Cloning the repository
 
-To clone the Dexter repository, please click *Clone a Repository* inside Visual Studio in the Welcome screen, setting the repository to be a GitHub repository with the URL of `https://github.com/Frostrix/Dexter`. Click "Open".
+To clone the Dexter repository, please click *Clone a Repository* inside Visual Studio in the Welcome screen, setting the repository to be a GitHub repository with the URL of `https://github.com/Frostrix/Dexter`. Click "Open" and it should clone the repository.
 
 ## Updating Discord.Net
 
