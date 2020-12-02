@@ -30,6 +30,12 @@ All variables and arguments are typed; avoid `dynamic` or `Object` in any case w
 
 ## Naming
 
+### Use PascalCase
+
+In general, all naming conventions in Dexter use PascalCase. This includes classes, private and public variables and methods.
+
+If a parameter variable name interferes with a variable in the class, use this.Variable // Variable.
+
 ### Avoid abbreviations
 
 Unless the abbreviation is more recognizable than the expansion (e.g. XML, HTTP, JSON), expand abbreviations when selecting a name for an identifier. In general, avoid one-character names unless one character is idiomatic (for example, prefer Index over i, but prefer x over horizontalPosition).
