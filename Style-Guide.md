@@ -8,7 +8,7 @@ In some cases (for example, line wrapping around if statements) the C# style gui
 
 ## New Line Formatting
 
-In general, the **new line** formatting options in Visual Studio should be **turned off*. This is to provide greater readability. 
+In general, the **new line** formatting options in Visual Studio should be **turned off**. This is to provide greater readability. 
 
 1. To do this, go to Tools -> Options in Visual Studio.
 
