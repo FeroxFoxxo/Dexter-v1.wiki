@@ -34,11 +34,11 @@ Open up the solution file (Dexter.SLN) and find the JSONExemplars.ZIP file. This
 
 1. Double click the JSONExemplars.ZIP compressed folder.
 
-2. Extract the .JSON files in the contents of JSONExemplars to your Desktop.
+2. Extract the JSON files in the contents of JSONExemplars to your Desktop.
 
-3. Drag these .JSON files into the Configurations folder inside the Dexter solution in Visual Studio.
+3. Drag these JSON files into the Configurations folder inside the Dexter solution in Visual Studio.
 
-4. Check all these .JSON files are set to `Copy if newer` in the `Copy to Output Directory` option in the `Properties` window.
+4. Check all these JSON files are set to `Copy if newer` in the `Copy to Output Directory` option in the `Properties` window.
 
 5. Edit the configurations in the JSON files to the suitable configurations for your setup. Most notably setting the `TOKEN` string in the BotConfiguration.JSON folder to be the token of your bot.
 
