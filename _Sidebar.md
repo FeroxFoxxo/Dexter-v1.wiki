@@ -4,4 +4,5 @@
 
 - [Home](https://github.com/Frostrix/Dexter/wiki)
 - [Contributor Guide](https://github.com/Frostrix/Dexter/blob/master/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/Frostrix/Dexter/blob/master/CODE_OF_CONDUCT.md)
 
