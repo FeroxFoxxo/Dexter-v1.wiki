@@ -4,7 +4,7 @@ Make sure you have the following dependencies available:
 
 * Windows
 
-* Visual Studio Community Preview
+* Visual Studio Community **Preview**
 
     * .NET Desktop Development checked in the Workloads tab.
 
