@@ -41,3 +41,11 @@ Open up the solution file (Dexter.SLN) and find the JSONExemplars.ZIP file. This
 4. Check all these .JSON files are set to `Copy if newer` in the `Copy to Output Directory` option in the `Properties` window.
 
 5. Edit the configurations in the JSON files to the suitable configurations for your setup. Most notably setting the `TOKEN` string in the BotConfiguration.JSON folder to be the token of your bot.
+
+## Starting Dexter
+
+To initialize Dexter, please click the `Start` button at the top of the Visual Studio toolbar. This will build the program and launch it.
+
+Once it has initialized, it will print `Gateway: Ready` and the ASCII art at the top should change to the name of the bot. The title of the console should also change accordingly, showing related information.
+
+To enable notifications for when Dexter has booted, please enable the `EnableStartupAlert` field in the `BotConfiguration.JSON` file.
