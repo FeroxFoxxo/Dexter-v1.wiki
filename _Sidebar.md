@@ -11,6 +11,7 @@
 ## Development 
 - [Setting up the development environment](https://github.com/Frostrix/Dexter/wiki/Setting-Up-The-Development-Environment)
 - [Creating your first module](https://github.com/Frostrix/Dexter/wiki/Creating-Your-First-Module)
+- [Creating your first command](https://github.com/Frostrix/Dexter/wiki/Creating-Your-First-Command)
 
 ## Concepts
 - [Dependency Injection](https://github.com/Frostrix/Dexter/wiki/Dependency-Injection)
