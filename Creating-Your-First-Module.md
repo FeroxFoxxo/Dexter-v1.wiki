@@ -12,7 +12,7 @@ Dexter handles command modules differently from the standard Discord.NET impleme
 
 - The type of commands that exist in the module, i.e. `Utility`, followed by `Commands`. Therefore, the `Utility` module will be all the commands in the `UtilityCommands` folder.
 
-Each class file in this folder is a *partial class*. These partial classes together make up the modules class on compile.
+Each class file in this folder is a *partial class*. These partial classes together make up the module's class on compile.
 
 These partial classes also belong to the `Dexter.Commands` namespace rather than the `Dexter.Commands.MODULE` namespace, as once they are compiled they will all be able to be located in the same place.
 
