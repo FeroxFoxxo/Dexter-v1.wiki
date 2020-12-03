@@ -22,7 +22,7 @@ As modules need to be initialized so the compiler knows both what dependencies t
 
 This class is called `_Initialization.cs`, and should be found in each module's folder.
 
-To specify this class is a module, *only* the `_Initialization` file should extend upon the abstract `DiscordModule` class. Classes extending this abstract class are what are loaded up into our CommandService.
+To specify this class is a module, *only* the `_Initialization` file should extend upon the abstract `DiscordModule` class. Classes extending this abstract class are what are to be loaded up into our CommandService.
 
 This class should be a `public partial class`, like all other classes in the folder.
 
