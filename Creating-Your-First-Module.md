@@ -58,7 +58,7 @@ namespace Dexter.Commands {
 
 - This class is a `public partial` class, as to be able to be loaded up properly with all the other partial classes containing our commands.
 
-- This class contains a *constructor*, where dependencies are automatically injected into from the `InitializeDependencies` class. These injected dependencies can then be used by the commands in the modules. For more information on this class, please check out the [dependency injection concepts](https://github.com/Frostrix/Dexter/wiki/Dependency-Injection) wiki.
+- This class contains a *constructor*, where dependencies are automatically injected into from the `InitializeDependencies` class. These injected dependencies can then be used by the commands in the modules. For more information on this class, please check out the [dependency injection concepts](https://github.com/Frostrix/Dexter/wiki/Dependency-Injection) wiki page.
 
 ## Attributes
 
