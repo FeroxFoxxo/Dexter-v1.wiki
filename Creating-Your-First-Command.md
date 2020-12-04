@@ -59,6 +59,19 @@ Should a parameter include spaces, the parameter must be wrapped in quotes. For 
 
 If you would like a parameter to parse until the end of a command, flag the parameter with the `[Remainder]` attribute. This will allow a user to invoke a command without wrapping a parameter in quotes.
 
+### Attributes
+
+Dexter employs the use of a variety of attributes to add information of a command, its usage and context of it. The following attributes are available for use in commands.
+
+- `[Command(string COMMAND_NAME)]` - specifies the name of the command.
+- `[Summary(string SUMMARY)]` - specifies a brief summary of the command that will be shown in the `~help` command, unless overriden by the `[ExtendedSummary]` attribute (see bellow).
+- `[Alias(string ALIAS1 ...)]` - specifies other names that the command may come under.
+- `[BotChannel]` - specifies the given command can only be run in a dedicated bot channel.
+- `[CommandCooldown(int COOLDOWN)]` - specifies the given command can only be used X seconds in a channel, specified by the COOLDOWN parameter parsed. Overrides if the command is sent in a specified bot channel.
+- `[ExtendedSummaryAttribute]` - specifies an extended summary of a command that will not show in the help menu but rather the command `~help [COMMAND]`.
+- `[RequireAdministrator]` - specifies the given command may only be used by an Administrator.
+- `[RequireModerator]` - specifies the given command may only be used by a Moderator.
+
 ### Command Context
 
 Every command can access the execution context through the Context property on DiscordModule. ICommandContext allows you to access the message, channel, guild, user, and the underlying Discord client that the command was invoked from.
