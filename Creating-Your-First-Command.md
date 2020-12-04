@@ -63,14 +63,15 @@ If you would like a parameter to parse until the end of a command, flag the para
 
 Dexter employs the use of a variety of attributes to add information of a command, its usage and context of it. The following attributes are available for use in commands.
 
-- `[Command(string COMMAND_NAME)]` - specifies the name of the command.
-- `[Summary(string SUMMARY)]` - specifies a brief summary of the command that will be shown in the `~help` command, unless overriden by the `[ExtendedSummary]` attribute (see bellow).
-- `[Alias(string ALIAS1 ...)]` - specifies other names that the command may come under.
+- `[Command(CommandName)]` - specifies the name of the command.
+- `[Summary(Summary...)]` - specifies a brief summary of the command that will be shown in the `~help` command, unless overriden by the `[ExtendedSummary]` attribute (see bellow).
+- `[Alias(Aliases...)]` - specifies other names that the command may come under.
 - `[BotChannel]` - specifies the given command can only be run in a dedicated bot channel.
-- `[CommandCooldown(int COOLDOWN)]` - specifies the given command can only be used X seconds in a channel, specified by the COOLDOWN parameter parsed. Overrides if the command is sent in a specified bot channel.
+- `[CommandCooldown(Cooldown)]` - specifies the given command can only be used X seconds in a channel, specified by the COOLDOWN parameter parsed. Overrides if the command is sent in a specified bot channel.
 - `[ExtendedSummary]` - specifies an extended summary of a command that will not show in the help menu but rather the command `~help [COMMAND]`.
 - `[RequireAdministrator]` - specifies the given command may only be used by an Administrator.
 - `[RequireModerator]` - specifies the given command may only be used by a Moderator.
+- `[RequireBotPermission(ChannelPermission)]` - specifies a specific channel permission the command requires to run.
 
 ### Command Context
 
