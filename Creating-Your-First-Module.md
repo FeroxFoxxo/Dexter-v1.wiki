@@ -33,17 +33,11 @@ namespace Dexter.Commands {
 
     public partial class UtilityCommands : DiscordModule {
 
-        private readonly LoggingService LoggingService;
+        public LoggingService LoggingService { get; set; }
 
-        private readonly ProfileService ProfileService;
+        public ProfileService ProfileService { get; set; }
 
-        private readonly DiscordSocketClient DiscordSocketClient;
-
-        public UtilityCommands(LoggingService LoggingService, ProfileService ProfileService, DiscordSocketClient DiscordSocketClient) {
-            this.LoggingService = LoggingService;
-            this.ProfileService = ProfileService;
-            this.DiscordSocketClient = DiscordSocketClient;
-        }
+        public DiscordSocketClient DiscordSocketClient { get; set; }
 
     }
 
@@ -58,7 +52,7 @@ namespace Dexter.Commands {
 
 - This class is a `public partial` class, as to be able to be loaded up properly with all the other partial classes containing our commands.
 
-- This class contains a *constructor*, where dependencies are automatically injected into from the `InitializeDependencies` class. These injected dependencies can then be used by the commands in the modules. For more information on this class, please check out the [dependency injection concepts](https://github.com/Frostrix/Dexter/wiki/Dependency-Injection) wiki page.
+- Each injected dependency *must* be public with the { get; set; } attributes.
 
 ## Attributes
 
