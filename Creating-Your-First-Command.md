@@ -68,7 +68,7 @@ Dexter employs the use of a variety of attributes to add information of a comman
 - `[Alias(string ALIAS1 ...)]` - specifies other names that the command may come under.
 - `[BotChannel]` - specifies the given command can only be run in a dedicated bot channel.
 - `[CommandCooldown(int COOLDOWN)]` - specifies the given command can only be used X seconds in a channel, specified by the COOLDOWN parameter parsed. Overrides if the command is sent in a specified bot channel.
-- `[ExtendedSummaryAttribute]` - specifies an extended summary of a command that will not show in the help menu but rather the command `~help [COMMAND]`.
+- `[ExtendedSummary]` - specifies an extended summary of a command that will not show in the help menu but rather the command `~help [COMMAND]`.
 - `[RequireAdministrator]` - specifies the given command may only be used by an Administrator.
 - `[RequireModerator]` - specifies the given command may only be used by a Moderator.
 
