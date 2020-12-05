@@ -8,7 +8,7 @@ The general process for submitting code to Dexter is as follows:
 
 1. Fork the repository on GitHub (see the [contributing guide](https://github.com/Frostrix/Dexter/blob/master/CONTRIBUTING.md) for advice on doing this and in general setting up your development environment).
 
-2. Create a branch off master on your GitHub fork of the repository, and implement your change. Make sure it is tested. You must follow the guidelines described in the Style guide for the Dexter repo.
+2. Create a branch off master on your GitHub fork of the repository, and implement your change. Make sure it is tested. You must follow the guidelines described in the [Style guide](https://github.com/Frostrix/Dexter/wiki/Style-Guide) for the Dexter repo.
 
 3. Submit this branch as a PR to the relevant Dexter repository.
 
