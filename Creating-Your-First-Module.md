@@ -63,3 +63,21 @@ Modules can currently only take in one attribute, that being the `EssentialModul
 - The ConfigurationCommands module, which is used to both enable and disable modules that cause issues or the likes.
 
 Module attributes *have to be specified* in the `_Initialization.cs` class.
+
+## Module Methods
+
+Modules have access to the following methods. These methods can simply be used through invoking.
+
+- BuildEmbed (EmojiEnum)
+    - Takes in the thumbnail of the embed you wish to create.
+    - Returns a new embed builder with the specified thumbnail and color assosiated.
+
+- SendForAdminApproval (CallbackMethod, CallbackParameters, Author, Proposal)
+    - Takes in the method that the approval will callback to, a dictionary of parameters, the ID of the author and the proposal for the confirmation.
+    - Builds a proposal embed (similar to suggestions) that will be sent in the given moderator channel.
+
+- CreateReactionMenu (EmbedBuilders, Channel)
+    - Creates a scrollable reaction menu of pages for each embed in the array of embed builders to be sent to a channel.
+
+- CreateEventTimer (CallbackMethod, CallbackParameters, ExpirationTime)
+    - Takes in the method that the timer will run on the set expiration given, as well as the parameters that will be parsed.
