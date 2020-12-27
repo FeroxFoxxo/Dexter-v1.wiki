@@ -113,3 +113,7 @@ To run the command asynchronously, you may specify the `RunMode` of the command 
 This can be set in the Command attribute.
 `[Command("cmdexample", RunMode = RunMode.Async)]
 `
+
+## Extended Reading
+
+For more information on how to create complex commands, we recommend you check out the official Discord.Net documentation as this will go through all the methods and classes that you can interface with. 
