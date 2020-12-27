@@ -1,4 +1,4 @@
-# Your first contribution
+# Your first pull request
 ## Introduction
 
 Creating and managing a **pull request** to its completion is the last step to getting a contribution into the live version of the bot and actually working!
