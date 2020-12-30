@@ -32,9 +32,9 @@ By default, Dexter runs the NIGHTLY version of Discord.NET rather than one on NU
 
 Setup for Dexter is simple. All the configuration JSON files represent the configurations needed for Dexter DEV on the official development server. From here, assuming you have access to this server, all you need to do is parse in the token as a command line argument. If you do not have access to this server you are free to edit the JSON configuration files to suit your purpose, provided that in your push request they remain unchanged.
 
-To parse the token as a command line argument, please go to Project > Dexter Properties > Debug > Application arguments. Here please parse in your token by writing `--token` followed by your token.
+To parse the token as a command line argument, please go to `Project > Dexter Properties > Debug > Application arguments`. Here please parse in your token by writing `--token` followed by your token.
 
-E.G. a token of NjEzXXX would be parsed as `--token NjEzXX` in the `Application arguments` dialogue.
+E.G. a token of `NjEzXXX` would be parsed as `--token NjEzXX` in the `Application arguments` dialogue.
 
 ## Starting Dexter
 
