@@ -12,6 +12,7 @@
 - [Setting up the development environment](https://github.com/Frostrix/Dexter/wiki/Setting-Up-The-Development-Environment)
 - [Creating your first module](https://github.com/Frostrix/Dexter/wiki/Creating-Your-First-Module)
 - [Creating your first command](https://github.com/Frostrix/Dexter/wiki/Creating-Your-First-Command)
+- [Creating your first service](https://github.com/Frostrix/Dexter/wiki/Creating-Your-First-Service)
 - [Creating your first pull request](https://github.com/Frostrix/Dexter/wiki/Your-First-Pull-Request) 
 
 ## Concepts
