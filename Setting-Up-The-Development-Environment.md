@@ -28,19 +28,13 @@ By default, Dexter runs the NIGHTLY version of Discord.NET rather than one on NU
 
 5. Click on the checkbox next to Discord.NET (if available) and click the `Install` button next to the prerelease version you wish to update to if you already are not on the current version of Discord.NET.
 
-## Setting up configurations
+## Setting Up The Bot Token
 
-Open up the solution file (Dexter.SLN) and find the JSONExemplars.ZIP file. This file outlines example configuration files that you can use with Dexter for testing purposes.
+Setup for Dexter is simple. All the configuration JSON files represent the configurations needed for Dexter DEV on the official development server. From here, assuming you have access to this server, all you need to do is parse in the token as a command line argument. If you do not have access to this server you are free to edit the JSON configuration files to suit your purpose, provided that in your push request they remain unchanged.
 
-1. Double click the JSONExemplars.ZIP compressed folder.
+To parse the token as a command line argument, please go to Project > Dexter Properties > Debug > Application arguments. Here please parse in your token by writing `--token` followed by your token.
 
-2. Extract the JSON files in the contents of JSONExemplars to your Desktop.
-
-3. Drag these JSON files into the Configurations folder inside the Dexter solution in Visual Studio.
-
-4. Check all these JSON files are set to `Copy if newer` in the `Copy to Output Directory` option in the `Properties` window.
-
-5. Edit the configurations in the JSON files to the suitable configurations for your setup. Most notably setting the `TOKEN` string in the BotConfiguration.JSON folder to be the token of your bot.
+E.G. a token of NjEzXXX would be parsed as `--token NjEzXX` in the `Application arguments` dialogue.
 
 ## Starting Dexter
 
