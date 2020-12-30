@@ -17,3 +17,4 @@
 
 ## Concepts
 - [Dependency Injection](https://github.com/Frostrix/Dexter/wiki/Dependency-Injection)
+- [Storing Data](https://github.com/Frostrix/Dexter/wiki/Storing-Data)
