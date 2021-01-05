@@ -90,6 +90,7 @@ Modules have access to the following methods. These methods can simply be used t
 
 - CreateEventTimer (CallbackMethod, CallbackParameters, Expiration Time, TimerType)
     - Takes in the method that the timer will run on the set expiration given, as well as the parameters that will be parsed.
+    - Returns the ID of the time that has been added to the database.
 
 ### Command Context
 
