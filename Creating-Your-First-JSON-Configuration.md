@@ -2,7 +2,7 @@
 
 Dexter's JSON configuration files are used if you need read-only storage that is easy to access and manually update, and are configurations that are constant (that is, they do not change) or are server specific. Bellow outlines the method in which you create a configuration file. These configuration files are loaded up through C#'s in-build System.JSON namespace, in which these are serialized into objects. Keep in mind these objects are **read-only**, i.e: you can not modify and save the configuration files from within Dexter himself.
 
-### Scripting the JSON configuration
+## Scripting the JSON configuration
 
 The simplest way of storing data is through using a JSON configuration. These JSON configuration C# and .JSON files should both be located in the `Configurations` folder of the bot.
 
@@ -40,7 +40,7 @@ Take note that:
 - The class extends the abstract class of `JSONConfig`, used to reflexively identify and load in the class.
 - Variables having public getters and setters ( `{ get; set; }` ).
 
-### Setting up the JSON file
+## Setting up the JSON file
 
 On your first run of your program, Dexter will automatically create a blank configuration file based on your variables created in your class. You should drag this file out of your `build` folder, usually found in the `bin/Debug` folder of your project, into the same Configuration folder in your project that your .CS file is located.
 
