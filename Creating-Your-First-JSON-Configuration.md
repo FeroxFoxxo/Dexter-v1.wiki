@@ -1,4 +1,6 @@
-# JSON Configurations
+# Introduction
+
+Dexter's JSON configuration files are used if you need read-only storage that is easy to access and manually update, and are configurations that are constant (that is, they do not change) or are server specific. Bellow outlines the method in which you create a configuration file. These configuration files are loaded up through C#'s in-build System.JSON namespace, in which these are serialized into objects. Keep in mind these objects are **read-only**, i.e: you can not modify and save the configuration files from within Dexter himself.
 
 ### Scripting the JSON configuration
 
