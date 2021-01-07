@@ -2,7 +2,7 @@
 
 ### Scripting the JSON configuration
 
-The simplest of these two methods of storing data is through using a JSON configuration. These JSON configuration C# and .JSON files should both be located in the `Configurations` folder of the bot.
+The simplest way of storing data is through using a JSON configuration. These JSON configuration C# and .JSON files should both be located in the `Configurations` folder of the bot.
 
 To create a JSON configuration, please create a new C# class file in the `Configurations` folder with the name of the category of configuration, followed by `Configuration`. For example: configurations relating to proposals, including suggestion channels and emoji ID, should have the class name of `ProposalConfiguration`.
 
