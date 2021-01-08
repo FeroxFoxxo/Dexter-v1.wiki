@@ -47,3 +47,62 @@ Take note that:
 - The class extends the `Database` abstract class, which we use to load up the database. This class is located in `Dexter.Abstractions`, hence the import.
 - We have a table inside this database called Configurations. Usually the name of the table is the plural form of its entity class, however; this name may change based on its purpose. This table is declared by being a `public DbSet<TYPE>`, with the type being the entity class, and *must* have both a public getter and setter.
 
+## Scripting the entity
+
+In Entity Framework, each generated based on an entity. An entity is the row of data that a table may have. The entity class is located in the same namespace and folder as its database model.
+
+Each entity must have a key it uses to uniquely identify itself. This key should be *the most common way* that you query this entry with, and **must** be unique per entity, otherwise you will run into the common *another instance of this entity is already being tracked* exception. **Each entry must have a key attached to it**. Although keyless databases do exist in the specification, they lack many features. Hence, you should always have a field that is unique and will be the key of the entry.
+
+Each property of this entry should just be defined as a normal public variable **with public getters and setters attached to it**. The unique key of the database can be specified by using the `[Key]` data annotation.
+
+### Example of an entity class
+
+```cs
+using Dexter.Enums;
+using System.ComponentModel.DataAnnotations;
+
+namespace Dexter.Databases.FunTopics {
+
+    /// <summary>
+    /// The FunTopic class contains information on a topic, including the suggestor's ID and the question proposed.
+    /// </summary>
+    
+    public class FunTopic {
+
+        /// <summary>
+        /// The TOPIC ID field is the KEY of the database. It is what is used to delete the topic from the database.
+        /// </summary>
+        
+        [Key]
+
+        public int TopicID { get; set; }
+
+        /// <summary>
+        /// The PROPOSER ID field specifies the person who has proposed the topic to the bot.
+        /// </summary>
+        
+        public ulong ProposerID { get; set; }
+
+        /// <summary>
+        /// The TOPIC field specifies the topic that will be printed once the command has run.
+        /// </summary>
+        
+        public string Topic { get; set; }
+
+        /// <summary>
+        /// The EntryType specifies whether this topic has been added or removed.
+        /// </summary>
+        
+        public EntryType EntryType { get; set; }
+
+    }
+
+}
+```
+
+Take note that:
+- This class does not need to extend upon anything.
+- Each and every variable you wish to have in the table must have public getters and setters attached to it.
+- The key of the database must be specified, and uses the `[Key]` attribute.
+- Entities can type read enums (as these are cast to ints), but can not type read any other classes. This includes dictionaries and lists. If you wish to store classes in databases like these, it is highly recommended you **deserialize the data you wish to store in JSON, and to serialize this data back up when you need it** as this data will be stored in a string.
+
