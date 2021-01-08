@@ -112,7 +112,7 @@ Entity Framework is very simple in how you interface with an SQLite database, as
 
 ### Creating entities
 
-Entities can easily be created and added to and from a database by running the `Add` method on the DbSet you wish to add the entity to.
+Entities can easily be created and added to a database by running the `Add` method on the `DbSet` you wish to add the entity to.
 
 For example, the `InfractionsDB` has a table called `Infractions`, consisting of `Infraction` entities. To add a new entity to this database, you simply initialize it like a standard class, and parse this class into the table through the `Add` method. The code for this example would be as follows:
 
@@ -151,3 +151,15 @@ You can get properties of an entity by the same convention.
 This is the main advantage of using Entity Framework, it translates the SQLite data into a manageable entity which can easily be used within C#.
 
 **Reminder, when modifying a field of the entity you must run `SaveChanges()` on the database once you have finished modifying the entity.**
+
+## Removing entities
+
+Entities can easily be removed from a database by running the `Remove` method on the DbSet you wish to add the entity to.
+
+The remove method takes in the entity you wish to remove from the database.
+
+For example, if your entity is `Topic` and you want to remove it from the `Topics` table in the `TopicDB` database, you would use-
+
+`TopicDB.Topics.Remove(Topic);`
+
+**Reminder:** you must *save* the database after you've finished modifying it by using `SaveChanges();`
