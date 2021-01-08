@@ -106,3 +106,16 @@ Take note that:
 - The key of the database must be specified, and uses the `[Key]` attribute.
 - Entities can type read enums (as these are cast to ints), but can not type read any other classes. This includes dictionaries and lists. If you wish to store classes in databases like these, it is highly recommended you **deserialize the data you wish to store in JSON, and to serialize this data back up when you need it** as this data will be stored in a string.
 
+## Interfacing with databases
+
+Entity Framework is very simple in how you interface with an SQLite database, as is very high-level. This section will be split into four categories: creating, accessing, modifying and deleting entities.
+
+### Creating entities
+
+Entities can easily be created and added to and from a database by running the `Add` method on the DbSet you wish to add the entity to.
+
+For example, the `InfractionsDB` has a table called `Infractions`, consisting of `Infraction` entities. To add a new entity to this database, you simply initialize it like a standard class, and parse this class into the table through the `Add` method. The code for this example would be as follows:
+
+`InfractionsDB.Infractions.Add(new Infraction() { Variable1 = "", Variable1 = "" });`
+
+Note: you can initialize the variables in this class by either using `Infraction.Variable1 = ""` or by using squiggle brackets afterwards and directly initializing in when you create the class.
