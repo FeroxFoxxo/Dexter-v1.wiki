@@ -119,3 +119,6 @@ For example, the `InfractionsDB` has a table called `Infractions`, consisting of
 `InfractionsDB.Infractions.Add(new Infraction() { Variable1 = "", Variable1 = "" });`
 
 Note: you can initialize the variables in this class by either using `Infraction.Variable1 = ""` or by using squiggle brackets afterwards and directly initializing in when you create the class.
+
+### Accessing entities
+
