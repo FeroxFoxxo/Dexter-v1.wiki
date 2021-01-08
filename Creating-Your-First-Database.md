@@ -120,5 +120,34 @@ For example, the `InfractionsDB` has a table called `Infractions`, consisting of
 
 Note: you can initialize the variables in this class by either using `Infraction.Variable1 = ""` or by using squiggle brackets afterwards and directly initializing in when you create the class.
 
+**After you modify a table, whether that being adding, removing or modifying an entity, you must save it by using ``InfractionsDB.SaveChanges();`, else you may run into issues with the entry not being in the database if you try access it at a later time.**
+
 ### Accessing entities
 
+Entity Framework Core uses Language-Integrated Query (LINQ) to query data from the database. LINQ allows you to use C# (or your .NET language of choice) to write strongly typed queries. It uses your derived context and entity classes to reference database objects. EF Core passes a representation of the LINQ query to the database provider. Database providers in turn translate it to database-specific query language (for example, SQL for a relational database). Queries are always executed against the database even if the entities returned in the result already exist in the context.
+
+For more information about LINQ, please visit [Microsoft's documentation](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/basic-linq-query-operations) as they provide in depth information into the structure of LINQ and how it works.
+
+For example, the following is a valid LINQ query for the `CustomCommandsDB`:
+
+`CustomCommandsDB.CustomCommands.AsQueryable().Where(CustomCMD => CustomCMD.Alias.Contains(Name)).ToArray();`
+
+Note that, unless you wish to await this query, it is recommended you use the *AsQueryable* method, as these databases implement both Async and Query.
+
+To directly get an entity based on its key, you are able to use the `Find` method. **This is recommended if you know the key of the entity.**
+
+`CustomCommands.Find(Name);`
+
+Note that in these examples, the name of the custom command is the key of the database, and if we are unable to find the command by name we then are able to loop through all the command aliases to find a match.
+
+### Modifying entities
+
+To modify a property of an entity, you simply modify it like you would any class.
+
+For example, to change the state of a proposal you'd use `Proposal.ProposalStatus = ProposalStatus.Suggested`.
+
+You can get properties of an entity by the same convention.
+
+This is the main advantage of using Entity Framework, it translates the SQLite data into a manageable entity which can easily be used within C#.
+
+**Reminder, when modifying a field of the entity you must run `SaveChanges()` on the database once you have finished modifying the entity.**
