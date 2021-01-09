@@ -19,4 +19,4 @@
 
 ## Concepts
 - [Dependency Injection](https://github.com/Frostrix/Dexter/wiki/Dependency-Injection)
-- [Introduction To Storing Data](https://github.com/Frostrix/Dexter/wiki/Introduction-To-Storing-Data)
+- [Storing Data](https://github.com/Frostrix/Dexter/wiki/Storing-Data)
