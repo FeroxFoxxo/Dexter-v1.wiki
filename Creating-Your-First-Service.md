@@ -12,4 +12,4 @@ For example, you may wish to run a method whenever a user has joined. You are ab
 
 For further reading, it is recommended that you read over the [Discord.Net Events documentation](https://docs.stillu.cc/guides/concepts/events.html).
 
-These docs can also be used to find specific events and which classes they are fired in. These can be found in the API Documentation. 
+These docs can also be used to find specific events and which classes they are fired in. These can be found in the [API Documentation](https://docs.stillu.cc/api/index.html). 
