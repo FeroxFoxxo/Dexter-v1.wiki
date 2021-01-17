@@ -1,4 +1,6 @@
-<img src="https://us-furries.com/Dexter/DexLove.png" width="200" style="border-radius: 50%;" align="center">
+<div style="margin-left: auto;margin-right: auto;">
+<img src="https://us-furries.com/Dexter/DexLove.png" width="200" style="border-radius: 50%;" align="center"/>
+</div>
 
 # Dexter Wiki
 
