@@ -1,4 +1,4 @@
-![Dexter Love](https://us-furries.com/Dexter/DexLove.png)
+<img src="https://us-furries.com/Dexter/DexLove.png" width="200" style="border-radius: 50%;" align="center">
 
 # Dexter Wiki
 
