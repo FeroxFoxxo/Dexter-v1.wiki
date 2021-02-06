@@ -1,4 +1,4 @@
-<img src="https://us-furries.com/Dexter/DexLove.png" width="200" align="center"/>
+<img src="https://cdn.discordapp.com/attachments/781077443338960926/807479083297931264/DexLove.png" width="200" align="center"/>
 
 # Dexter Wiki
 
