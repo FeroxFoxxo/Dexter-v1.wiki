@@ -1,1 +1,1 @@
-[Home Page](https://github.com/Frostrix/Dexter) • [Wiki Docs](https://github.com/Frostrix/Dexter/wiki) • [USFurries](https://discord.gg/usfurries)
+[Home Page](https://github.com/Frostrix/Dexter) • [Wiki Docs](https://github.com/Frostrix/Dexter/wiki) • [USFurries Invite](https://discord.gg/usfurries)
