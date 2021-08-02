@@ -6,18 +6,6 @@ The primary goal of these style guidelines is to improve code readability so tha
 
 In some cases (for example, line wrapping around if statements) the C# style guide differs from the Dexter guide. For Dexter project code, the Dexter guide governs. The differences are a result of slightly different priorities. The Dexter guide is designed for making code highly readable even to people who have never seen the code before and are new to C#.
 
-## New Line Formatting
-
-In general, the **new line** formatting options in Visual Studio should be **turned off**. This is to provide greater readability. 
-
-1. To do this, go to Tools -> Options in Visual Studio.
-
-2. Scroll down and open the Text Editor option.
-
-3. From the Text Editor option, go to C# -> Code Style -> Formatting -> New Lines.
-
-4. Turn off **all the new line options** for both braces, keywords and expressions.
-
 ## Code Styling
 
 ### Avoid using if chains or ?: or == with enum values
